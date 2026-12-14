@@ -17,29 +17,19 @@
         <img src="assets/loader.gif" alt="Chargement...">
     </div>
 
+<header>
+    <nav class="navbar">
+        <h1 class="main-title glass">portfolio</h1>
 
-    <header>
-
-        <nav class="navbar">
-
-            <h1 class="main-title" class="glass">portfolio</h1>
-
-            
-
+        <div class="navbar-links">
             <a href="#informations-personnelles" class="glass">info perso</a>
-
             <a href="#parcours" class="glass">parcours</a>
-
             <a href="#compétences" class="glass">compétences</a>
-
             <a href="#projets" class="glass">projets</a>
-
             <a href="#contacts" class="glass">contact</a>
-
-
-        </nav>
-    
-    </header>
+        </div>
+    </nav>
+</header>
     
 
     <div id="informations-personnelles">
@@ -96,67 +86,68 @@
             <br><br>
         </p>
 
-        <div class="specialisation" class="glass">
+        
+        <div class="specialisation">
 
-            <div class="SISR">
-                <H2>SISR 🧩🔐🔧 :</H2>
-                <p>
-                    La spécialisation SISR (Solutions Infrastructures Système et Réseaux), comme son nom l'indique forme les éléve au système et reseaux informatique.
-                    (instalation, maintenance et sécurité)
-                    <br><br>
-                    les techniciens superieurs d'informatique systèmes et reseaux peuvent accéder aux métiers suivant:
-                    <br><br>
-                </p>
-                <ul>
-                    <li>
-                        Administrateur systèmes et réseaux
-                    </li>
+            <button class="pixel-btn specialisation-btn" onclick="afficherSpecialisation('SISR')">
+                SISR 🧩
+            </button>
 
-                    <li>Informaticien support et déploiement</li>
-
-                    <li>Pilote d’exploitation</li>
-
-                    <li>Support systèmes et réseaux</li>
-
-                    <li>Technicien d’infrastructure</li>
-
-                    <li>Technicien de production</li>
-
-                    <li>Technicien micro et réseaux</li>
-                </ul>
-            </div>
-
-            <hr><hr>
-
-            <div class="SLAM ">
-                <h2>SLAM 📱🎮💻 :</h2>
-                <p>
-                    La spécialisation SLAM (Solutions logiciles applications métiers), comme son nom l'indique elle forme de futuur devloppeur informatique.
-                    (frontend, backend, ormulation des besoins et spécifications, développement)
-                    <br><br>
-                    les techniciens superieurs d'informatique Solutions logiciels applications métiers a acceder aux étiers suivant:
-                    <br><br>
-                </p>
-
-                <ul>
-                    <li>Développeur d’applications informatiques</li>
-
-                    <li>Développeur informatique</li>
-
-                    <li>Analyste d’applications ou d’études</li>
-
-                    <li>Analyste programmeur</li>
-
-                    <li>Programmeur d’applications</li>
-
-                    <li>Responsable des services applicatifs</li>
-
-                    <li>Technicien d’études informatiques</li>
-
-                </ul>
-         </div>
+            <button class="pixel-btn specialisation-btn" onclick="afficherSpecialisation('SLAM')">
+                SLAM 💻
+            </button>
 
         </div>
+
+        <div id="SISR" class="specialisation-info glass" style="display: none;">
+
+            <h2>SISR 🧩🔐🔧</h2>
+
+            <p>
+                La spécialisation SISR (Solutions Infrastructures Systèmes et Réseaux)
+                forme les élèves aux systèmes et réseaux informatiques.
+                (Installation, maintenance et sécurité)
+            </p>
+
+            <p>Les métiers accessibles :</p>
+
+            <ul>
+                <li>Administrateur systèmes et réseaux</li>
+                <li>Informaticien support et déploiement</li>
+                <li>Pilote d'exploitation</li>
+                <li>Support systèmes et réseaux</li>
+                <li>Technicien d'infrastructure</li>
+                <li>Technicien de production</li>
+                <li>Technicien micro et réseaux</li>
+            </ul>
+
+        </div>
+
+
+        <div id="SLAM" class="specialisation-info glass" style="display: none;">
+
+            <h2>SLAM 📱🎮💻</h2>
+
+            <p>
+                La spécialisation SLAM (Solutions Logicielles et Applications Métiers)
+                forme de futurs développeurs informatiques.
+                (Frontend, backend, formulation des besoins et spécifications, développement)
+            </p>
+
+            <p>Les métiers accessibles :</p>
+
+            <ul>
+                <li>Développeur d'applications informatiques</li>
+                <li>Développeur informatique</li>
+                <li>Analyste d'applications ou d'études</li>
+                <li>Analyste programmeur</li>
+                <li>Programmeur d'applications</li>
+                <li>Responsable des services applicatifs</li>
+                <li>Technicien d'études informatiques</li>
+            </ul>
+
+        </div>
+
 
         <p class="glass">
             personellement avant le bts sio je connaissais très peu de languages, (python et C++) que j'avais du utilisé pour les carte arduino dans mes projets de première et terminale STI2D.
@@ -174,16 +165,20 @@
             <span class="text-sm text-gray-400">Engagement citoyen, esprit d’équipe, découverte de soi</span>
             </li>
             <li>
-            <strong>2022 :</strong> Bac STI2D – Spécialité Énergie & Environnement<br>
+            <strong>2023-2024 :</strong> Obtention du Bac STI2D – Spécialité Énergie & Environnement<br>
             <span class="text-sm text-gray-400">Formation technique orientée industrie, écoconception, systèmes intelligents</span>
             </li>
             <li>
-            <strong>2023-2024 :</strong> 1re année BTS SIO – Option SLAM<br>
+            <strong>2024-2025 :</strong> 1re année BTS SIO – Option SLAM<br>
             <span class="text-sm text-gray-400">Stage à la Mairie de Bois d’Arcy : <br>Développement deu site de la colorun 2025 de bois d'arcy, adaptation aux besoins institutionnels</span>
             </li>
             <li>
-            <strong>2024-2025 :</strong> 2e année de BTS SIO (en cours)<br>
+            <strong>2024-2025 :</strong> 2e année de BTS SIO <br>
             <span class="text-sm text-gray-400 italic">Actuellement en recherche d’une alternance en développement web / logiciel</span>
+            </li>
+            <li>
+                <strong>2026-2027 :</strong> Obtention du BTS SIO (en cours)<br>
+                <span class="text-sm text-gray-400">Preparation au diplome deuxieme année</span>
             </li>
         </ul>
     </section>

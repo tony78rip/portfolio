@@ -1,79 +1,11 @@
-.presentation{
-  display: flex;
-  flex-direction: row;
-}
 
+/* =====================================
+   PRESENTATION
+===================================== */
 
-.facebook, .instagram, .linkedin, .github, .phone{
-    height: 50px;
-    width: 50px;
-    border-radius: 5px;
-
-}
-
-
-body {
-  font-family: 'Rubik', monospace;
-  font-size: 1.5rem;
-  color: white;
-  text-shadow: 2px 2px 0 black;
-  background-image: url('./assets/BG_proto.png');
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  image-rendering: pixelated;
-}
-
-
-#loader {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;  
-  height: 100vh; 
-  background-color: black;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
-  margin: auto;
-}
-
-#loader img {
-  width: 50vw;
-  height: 50vh;
-  object-fit: contain; /* ou contain selon l'effet souhaité */
-  image-rendering: pixelated;
-}
-
-#sprite {
-  image-rendering: pixelated;
-  object-fit: cover;
-  width: 350px;
-  height: auto;
-}
-
-#diplomes {
-    position: relative;
-    overflow: hidden;
-}
-
-#informations-personnelles {
-  display: flex;
-  flex-direction: row; 
-  justify-content: space-between;
-}
-
-
-.pixel-btn {
-    background-image: url('./assets/boutton.jpg');
-    background-size: cover;
-    width: 150px;
-    height: 50px;
-    border: none;
-    color: white;
-    font-size: 14px;
-    cursor: pointer;
+.presentation {
+    display: flex;
+    flex-direction: row;
 }
 
 .presentation-text {
@@ -85,127 +17,111 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2rem; /* espace entre sprite et texte */
+    gap: 2rem;
     padding: 2rem;
-    flex-wrap: wrap; /* permet d'être responsive */
+    flex-wrap: wrap;
 }
 
-.pixel-btn:hover {
-  filter: brightness(1.1);
-  transform: scale(1.05);
-  transition: 0.2s;
+#sprite {
+    image-rendering: pixelated;
+    object-fit: cover;
+    width: 350px;
+    height: auto;
 }
+
+
+/* =====================================
+   BODY ET BACKGROUND
+===================================== */
+
+body {
+    font-family: 'Rubik', monospace;
+    font-size: 1.5rem;
+    color: white;
+    text-shadow: 2px 2px 0 black;
+    background-image: url('./assets/BG_proto.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    image-rendering: pixelated;
+}
+
+
+/* =====================================
+   LOADER
+===================================== */
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    margin: auto;
+}
+
+#loader img {
+    width: 50vw;
+    height: 50vh;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+
+/* =====================================
+   IMAGES ET RESEAUX
+===================================== */
+
+.facebook,
+.instagram,
+.linkedin,
+.github,
+.phone {
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+}
+
+
+/* =====================================
+   TITRES ET TEXTES
+===================================== */
 
 h1, h2, h3 {
-  font-size: 2rem;
-  text-shadow: 2px 2px 0 black;
-  color: white;
+    font-size: 2rem;
+    text-shadow: 2px 2px 0 black;
+    color: white;
 }
 
 h1, h2 {
-  font-family: 'Press Start 2P', cursive;
-  font-size: 1.2rem;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.2rem;
 }
 
 p, a, li {
-  font-family: 'VT323', monospace;
-  font-size: 1.5rem;
-}
-
-
-
-.tech-stack {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-  margin-top: 1rem;
-}
-
-.tech {
-  position: relative;
-  width: 80px;
-  text-align: center;
-  color: white;
-  font-family: monospace;
-}
-
-.tech img {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-  cursor: pointer;
-  filter: drop-shadow(2px 2px 0 black);
-}
-
-.tech p {
-  margin-top: 5px;
-  font-size: 0.9rem;
-}
-
-.tech::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  bottom: 110%;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: black;
-  color: white;
-  padding: 5px 10px;
-  font-size: 0.75rem;
-  border-radius: 5px;
-  opacity: 0;
-  pointer-events: none;
-  transition: 0.2s ease;
-  white-space: nowrap;
-  z-index: 5;
-}
-
-.tech:hover::after {
-  opacity: 1;
-}
-
-
-.carousel {
-  overflow: hidden;
-  width: 100vw; /* toute la largeur de l’écran */
-  background: rgba(0, 0, 0, 0.3);
-  padding: 10px 0;
-}
-
-.carousel-track {
-  display: flex;
-  width: max-content; /* pour que ça déborde sans forcer */
-  animation: scroll 20s linear infinite;
-}
-
-.carousel-track img {
-  width: 100px;
-  height: auto;
-  margin: 0 40px;
-  object-fit: contain;
-  filter: drop-shadow(2px 2px 0 black);
-  transition: transform 0.2s;
-}
-
-.carousel-track:hover {
-  animation-play-state: paused;
-}
-
-@keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+    font-family: 'VT323', monospace;
+    font-size: 1.5rem;
 }
 
 .main-title {
-  font-size: 3rem;
-  font-weight: bold;
-  color: white;
-  text-shadow: 2px 2px 0 black;
-  font-family: 'Rubik', monospace; 
-  text-align: center;
-  margin: 1rem 0;
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 0 black;
+    font-family: 'Rubik', monospace;
+    text-align: center;
+    margin: 1rem 0;
 }
+
+
+/* =====================================
+   SECTIONS
+===================================== */
 
 #informations-personnelles,
 #presentation,
@@ -214,36 +130,432 @@ p, a, li {
 #projets,
 #contacts,
 #stage {
-  margin-top: 60px;
-  margin-bottom: 60px;
+    margin-top: 60px;
+    margin-bottom: 60px;
 }
 
-.specialisation{
-  display: flex;
-  flex-direction: row;
+#informations-personnelles {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#diplomes {
+    position: relative;
+    overflow: hidden;
 }
 
 .glass {
-  background: rgba(25, 25, 50, 0.4); 
-  border-radius: 1rem;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  padding: 20px;
-  color: white;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-}
-
-.telephone{
-  display: flex;
-  flex-direction: row;
-}
-
-footer{
-  display: flex;
-  flex-direction: column-reverse;
-  text-align: center;
+    background: rgba(25, 25, 50, 0.4);
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
 }
 
 
+/* =====================================
+   BOUTONS
+===================================== */
 
+button,
+.pixel-btn {
+    width: 150px;
+    height: 55px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 13px;
+    color: white;
+
+    background: rgba(91, 52, 155, 0.75);
+    border: 2px solid #c9b8ff;
+    border-radius: 6px;
+
+    box-shadow: 4px 4px 0 rgba(48, 29, 100, 0.45);
+    backdrop-filter: blur(6px);
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover,
+.pixel-btn:hover {
+    background: rgba(139, 103, 210, 0.9);
+    border-color: white;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 rgba(48, 29, 100, 0.45);
+}
+
+button:active,
+.pixel-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 rgba(48, 29, 100, 0.45);
+}
+
+button:focus-visible,
+.pixel-btn:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   SPECIALISATIONS BTS
+===================================== */
+
+.specialisation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.specialisation-info {
+    margin: 20px auto;
+    max-width: 900px;
+    animation: apparition 0.3s ease;
+}
+
+.specialisation-info h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   COMPETENCES
+===================================== */
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.tech {
+    position: relative;
+    width: 80px;
+    text-align: center;
+    color: white;
+    font-family: monospace;
+}
+
+.tech img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    cursor: pointer;
+    filter: drop-shadow(2px 2px 0 black);
+}
+
+.tech p {
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
+
+.tech::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+    border-radius: 5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s ease;
+    white-space: nowrap;
+    z-index: 5;
+}
+
+.tech:hover::after {
+    opacity: 1;
+}
+
+
+/* =====================================
+   CAROUSEL
+===================================== */
+
+.carousel {
+    overflow: hidden;
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px 0;
+}
+
+.carousel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.carousel-track img {
+    width: 100px;
+    height: auto;
+    margin: 0 40px;
+    object-fit: contain;
+    filter: drop-shadow(2px 2px 0 black);
+    transition: transform 0.2s;
+}
+
+.carousel-track:hover {
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.navbar .main-title {
+    margin: 0;
+    padding: 15px 30px;
+    font-size: 2.5rem;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.navbar-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 130px;
+    padding: 15px 20px;
+
+    color: white;
+    font-family: 'VT323', monospace;
+    font-size: 1.8rem;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-shadow: 2px 2px 0 black;
+
+    background: rgba(25, 25, 70, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.navbar-links a:hover {
+    background: rgba(139, 103, 210, 0.9);
+    border-color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-links a:active {
+    transform: translateY(1px);
+}
+
+
+/* =====================================
+   TELEPHONE ET FOOTER
+===================================== */
+
+.telephone {
+    display: flex;
+    flex-direction: row;
+}
+
+footer {
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    button,
+    .pixel-btn {
+        width: 130px;
+        font-size: 11px;
+    }
+
+    .specialisation-info {
+        width: 95%;
+    }
+
+    .navbar .main-title {
+        font-size: 1.8rem;
+    }
+
+    .navbar-links {
+        gap: 10px;
+    }
+
+    .navbar-links a {
+        min-width: 110px;
+        padding: 12px;
+        font-size: 1.4rem;
+    }
+}
+
+/* =====================================
+   LIMITES DE LA FENÊTRE
+===================================== */
+
+/* Évite les débordements */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Les images ne dépassent jamais leur conteneur */
+img {
+    max-width: 100%;
+}
+
+/* Les sections restent dans la fenêtre */
+section,
+header,
+footer,
+.navbar {
+    max-width: 100%;
+}
+
+/* Présentation adaptable */
+#informations-personnelles,
+.presentation,
+.presentation-content {
+    max-width: 100%;
+    flex-wrap: wrap;
+}
+
+/* Carousel */
+.carousel {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Les panneaux ne dépassent pas */
+.glass,
+.specialisation-info {
+    max-width: 100%;
+}
+
+/* =====================================
+   TABLETTES ET MOBILES
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    #informations-personnelles {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .presentation {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .presentation-content {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    #sprite {
+        width: min(350px, 85vw);
+    }
+
+    .presentation-text {
+        width: 100%;
+    }
+
+    .telephone {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .glass {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Petits écrans */
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 1.2rem;
+    }
+
+    h1, h2 {
+        font-size: 1rem;
+    }
+
+    p, a, li {
+        font-size: 1.2rem;
+    }
+
+    #informations-personnelles,
+    #presentation,
+    #diplomes,
+    #competences,
+    #projets,
+    #contacts,
+    #stage {
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+}

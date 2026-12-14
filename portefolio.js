@@ -18,10 +18,51 @@ L.marker([48.8831, 2.1347]).addTo(map)
   .openPopup();
 
 
-L.marker([48.885, 2.212]).addTo(map)
-  .bindPopup('📍 Mont Valérien (Nanterre) – Autre possibilité');
-
 
 L.marker([48.7412, 1.8493]).addTo(map)
   .bindPopup('📍 Osmoy (78) – je vie ici');
+
+
+
+
+function afficherSpecialisation(nom) {
+
+    const sisr = document.getElementById('SISR');
+    const slam = document.getElementById('SLAM');
+
+    const element = document.getElementById(nom);
+
+    if (element.style.display === 'block') {
+        element.style.display = 'none';
+        return;
+    }
+
+    sisr.style.display = 'none';
+    slam.style.display = 'none';
+
+    element.style.display = 'block';
+}
+
+
+// Fermer lorsqu'on clique en dehors
+document.addEventListener('click', function(event) {
+
+    const sisr = document.getElementById('SISR');
+    const slam = document.getElementById('SLAM');
+
+    const boutons = document.querySelectorAll('.specialisation-btn');
+
+    const clicDansSISR = sisr.contains(event.target);
+    const clicDansSLAM = slam.contains(event.target);
+
+    const clicSurBouton = [...boutons].some(
+        bouton => bouton.contains(event.target)
+    );
+
+    if (!clicDansSISR && !clicDansSLAM && !clicSurBouton) {
+        sisr.style.display = 'none';
+        slam.style.display = 'none';
+    }
+
+});
 
