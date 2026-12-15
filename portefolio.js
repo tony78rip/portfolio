@@ -25,6 +25,7 @@ L.marker([48.7412, 1.8493]).addTo(map)
 
 
 
+  
 function afficherSpecialisation(nom) {
 
     const sisr = document.getElementById('SISR');
